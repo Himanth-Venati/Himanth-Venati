@@ -2,19 +2,18 @@
  ### Hi everbody, Hima here👋
 ### About Me:
 
-👨 Young, energetic mechanical engineer and software developer poised to excel in fast-paced construction or IT environments
+👨 Young, energetic software developer poised to excel in fast-paced IT environments
 
-I am a young professional about to complete my Master’s degree in Scientific Instrumentation.
-Equipped with a strong background in Machine Learning and
-Deep Learning , I thrive on working collaboratively to solve problems and
+I am a young professional who completed my Master’s degree in Scientific Instrumentation.
+Equipped with a strong background in Data Science.
+LLM's, Deep Learning, I thrive on working collaboratively to solve problems and
 complete complex projects. I am also an enthusiastic software developer with
 strong interpersonal skills and a talent for acting as the communications
 hub between colleagues and senior management. Lastly, I am a fast and eager
 learner ready to contribute to the success of your organization.
 
 My goal is to find a company that believes in its employees and helps them grow while they bring their 100% to the company.
-Connect with me if you are looking for a personable and enthusiastic young
-engineering professional ready to make my mark on your organization.
+Connect with me if you are looking for a personable and enthusiastic young engineering professional ready to make my mark on your organization.
 
 
 
