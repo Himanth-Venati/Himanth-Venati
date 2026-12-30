@@ -31,6 +31,13 @@ I'm especially interested in reliable, privacy-aware AI systems and applied AI e
 
 ---
 
+## Featured Projects
+
+- **[AI Rule Compass](projects/ai-rule-compass/README.md)** — Privacy-first regulatory intelligence and hybrid information retrieval across AI, data protection and cybersecurity sources. Includes document versioning, BM25 + bge-m3 retrieval and evaluation on 80 unseen questions.
+- **[RootIQ](https://github.com/Himanth-Venati/root_iq)** — Modular AI + IoT plant monitoring concept, designed around sensor-driven observation, cautious automation and safe local fallback.
+
+---
+
 ## Professional Background
 
 - **DigiFors GmbH — Software Developer (AI Focus), Leipzig**  
