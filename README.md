@@ -1,10 +1,10 @@
 # Hi, I'm Himanth Venati 👋
 
-### AI Engineer | LLM Applications · NLP · Machine Learning · Python
+### AI Engineer | LLM Applications · NLP · Multimodal AI · Python
 
 I'm an AI-focused software developer based in **Leipzig, Germany**, with 6+ years of combined professional experience across software development, data science, and engineering.
 
-I build practical AI applications and the software systems around them. My current technical focus includes Python-based AI services, large language model (LLM) applications, retrieval-augmented generation (RAG), natural language processing, machine learning, and self-hosted inference.
+I build practical AI applications and the software systems around them. My technical experience includes Python-based AI services, LLM experimentation and evaluation, LoRA fine-tuning, retrieval-augmented generation (RAG), natural language processing, image classification, and CPU/GPU-aware model deployment.
 
 I'm especially interested in reliable, privacy-aware AI systems and applied AI engineering.
 
@@ -13,32 +13,34 @@ I'm especially interested in reliable, privacy-aware AI systems and applied AI e
 ## What I Work With
 
 **AI & Machine Learning**
-- Python, PyTorch, NLP and image classification
-- LLM application development, vLLM and prompt engineering
-- Retrieval-Augmented Generation (RAG)
-- Model evaluation and multi-stage processing workflows
+- Python, PyTorch, NLP and image/media classification
+- Open-weight LLM experimentation, LoRA-based fine-tuning and model benchmarking
+- RAG applications and prompt engineering
+- Coreference-resolution experiments and multi-stage NLP workflows
+- Model quantisation and local inference with llama.cpp
 
 **Backend & Software Engineering**
-- FastAPI, REST APIs and asynchronous programming
-- Pydantic, SQL and PostgreSQL
+- FastAPI and Python backend services
+- SQL and PostgreSQL
 - Git and software testing
 
 **Infrastructure & Deployment**
 - Docker and Docker Compose
-- Linux, Proxmox and self-hosted AI deployments
+- Linux, Proxmox and self-hosted AI environments
+- CPU/GPU resource-aware deployment and inference
 
 ---
 
 ## Professional Background
 
 - **DigiFors GmbH — Software Developer (AI Focus), Leipzig**  
-  Developing and integrating AI capabilities into professional software workflows, including LLM applications, NLP, machine learning and Python backend services.
+  Developing and integrating AI capabilities into digital forensics workflows. Work includes LLM experimentation, LoRA fine-tuning and model benchmarking; an internal RAG chatbot; a multi-stage German grammar and spelling pipeline using coreference-resolution approaches and LangGraph; and Python backend services with FastAPI. Currently working on a multimodal media classification system that combines information from images, video, audio and text to support knowledge-graph-based contextual understanding. Also work with CPU/GPU deployment, local inference using llama.cpp and model quantisation.
 
 - **Daimler Truck AG — Data Scientist Intern, Germany**  
   Worked on truck-sales forecasting, statistical model evaluation, SQL-based data workflows and Power BI reporting.
 
 - **TIL Healthcare — Trainee Engineer, India**  
-  Worked with technical documentation, preventive maintenance and equipment issue analysis.
+  Worked with HVAC technical documentation, preventive maintenance scheduling, equipment issue analysis, root-cause identification and quality/maintenance reporting.
 
 ---
 
@@ -53,7 +55,7 @@ I'm especially interested in reliable, privacy-aware AI systems and applied AI e
 
 ## Current Interests
 
-Applied AI engineering, LLM evaluation, RAG systems, multimodal machine learning, AI infrastructure, and building practical independent projects.
+Applied AI engineering, LLM evaluation, RAG systems, multimodal machine learning, knowledge graphs, model optimisation, AI infrastructure, and building practical independent projects.
 
 ---
 
